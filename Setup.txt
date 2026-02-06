@@ -1,0 +1,18 @@
+Install Required Dependencies
+
+Run these once from the project root:
+
+pip install streamlit torch torchvision torchaudio
+pip install faiss-cpu pandas matplotlib scikit-learn
+pip install git+https://github.com/openai/CLIP.git
+pip install openai-whisper soundfile pydub
+pip install groq python-dotenv
+pip install -r requirements.txt
+
+Run Evaluation (Optional but Recommended) (Graphs and analytical Data)
+python notebooks/evaluate_metadata.py
+
+
+Run the Chatbot Application (MAIN COMMAND)
+📍 From project root directory:
+streamlit run app/app.py

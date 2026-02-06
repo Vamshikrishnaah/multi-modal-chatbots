@@ -1,0 +1,57 @@
+﻿[
+  {
+    "product_id": "AMZ_0001",
+    "category": "Jacket",
+    "gender": "Men",
+    "color": "Black",
+    "size": "M",
+    "price": "45",
+    "image": "AMZ_0001.jpg",
+    "brand": "Amazon Fashion",
+    "description": "Men's black leather biker jacket suitable for winter and casual wear."
+  },
+  {
+    "product_id": "AMZ_0002",
+    "category": "T-Shirt",
+    "gender": "Women",
+    "color": "White",
+    "size": "S",
+    "price": "18",
+    "image": "AMZ_0002.jpg",
+    "brand": "Amazon Basics",
+    "description": "Women's white cotton t-shirt for everyday casual use."
+  },
+  {
+    "product_id": "AMZ_0003",
+    "category": "Jeans",
+    "gender": "Men",
+    "color": "Blue",
+    "size": "L",
+    "price": "35",
+    "image": "AMZ_0003.jpg",
+    "brand": "Amazon Brand",
+    "description": "Men's blue slim-fit denim jeans with a modern style."
+  },
+  {
+    "product_id": "AMZ_0004",
+    "category": "Dress",
+    "gender": "Women",
+    "color": "Red",
+    "size": "M",
+    "price": "60",
+    "image": "AMZ_0004.jpg",
+    "brand": "Amazon Fashion",
+    "description": "Elegant red dress designed for evening and party occasions."
+  },
+  {
+    "product_id": "AMZ_0005",
+    "category": "Sneakers",
+    "gender": "Unisex",
+    "color": "Black",
+    "size": "42",
+    "price": "55",
+    "image": "AMZ_0005.jpg",
+    "brand": "Amazon Footwear",
+    "description": "Black unisex sneakers designed for comfort and daily wear."
+  }
+]
